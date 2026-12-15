@@ -1,0 +1,187 @@
+{
+  "projects": [
+    {
+      "name": "ResumeMatch AI",
+      "category": "NLP & GenAI",
+      "description": "Resume and job description matching with skill-gap analysis.",
+      "technologies": [
+        "BERT",
+        "Transformers",
+        "TF-IDF",
+        "Cosine similarity",
+        "Tokenization",
+        "Semantic chunking",
+        "PyTorch",
+        "Gradio"
+      ],
+      "result": "93K+ benchmark document pairs",
+      "details": "Compared lexical matching with transformer-based approaches."
+    },
+    {
+      "name": "AEGIS",
+      "category": "AI & Security",
+      "description": "Multi-channel phishing and scam detection prototype.",
+      "technologies": [
+        "Machine learning",
+        "Text classification",
+        "URL classification",
+        "FastAPI",
+        "Flutter",
+        "Android"
+      ]
+    },
+    {
+      "name": "Adversarial ML for URL Security",
+      "category": "AI & Security",
+      "description": "Investigated adversarial robustness in URL classification.",
+      "technologies": [
+        "Adversarial machine learning",
+        "Classification",
+        "Model retraining"
+      ]
+    },
+    {
+      "name": "AI-Driven Fake News Detector",
+      "category": "NLP & GenAI",
+      "description": "Fine-tuned a transformer model for news classification.",
+      "technologies": [
+        "DistilBERT",
+        "Fine-tuning",
+        "NLP",
+        "Binary classification"
+      ],
+      "result": "98.2% validation accuracy"
+    },
+    {
+      "name": "SmartChef",
+      "category": "Deep Learning",
+      "description": "Ingredient image classification using transfer learning.",
+      "technologies": [
+        "ResNet-18",
+        "CNN",
+        "Transfer learning",
+        "Fruits-360",
+        "Computer vision"
+      ]
+    },
+    {
+      "name": "BRCA Cancer Subtyping",
+      "category": "Data Science",
+      "description": "Integrated genomic data for breast cancer subtype analysis.",
+      "technologies": [
+        "mRNA",
+        "Copy number variation",
+        "Dimensionality reduction",
+        "t-SNE"
+      ]
+    },
+    {
+      "name": "SafeConnect-Lite",
+      "category": "Machine Learning",
+      "description": "Healthcare FAQ assistant with rule-based triage.",
+      "technologies": [
+        "Information retrieval",
+        "Rule-based systems",
+        "NLP"
+      ]
+    },
+    {
+      "name": "Secure QR Code Generator",
+      "category": "Cybersecurity",
+      "description": "Secure QR generation and expiration-based validation.",
+      "technologies": [
+        "Python",
+        "Fernet",
+        "Encryption",
+        "Tamper detection",
+        "Tkinter"
+      ]
+    },
+    {
+      "name": "Stock Price Prediction",
+      "category": "Machine Learning",
+      "description": "Machine learning application for stock trend forecasting.",
+      "technologies": [
+        "Machine learning",
+        "Data pipelines",
+        "Forecasting"
+      ]
+    },
+    {
+      "name": "Blockchain Certificate Validation",
+      "category": "Cybersecurity",
+      "description": "Academic certificate verification using blockchain.",
+      "technologies": [
+        "Blockchain",
+        "Digital signatures",
+        "Certificate verification"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI & NLP",
+      "status": "Applied in projects and coursework",
+      "items": [
+        "Transformers",
+        "BERT",
+        "DistilBERT",
+        "TF-IDF",
+        "Classification",
+        "Transfer learning",
+        "Neural networks"
+      ]
+    },
+    {
+      "name": "Programming & tools",
+      "status": "Project and academic experience",
+      "items": [
+        "Python",
+        "SQL",
+        "PyTorch",
+        "FastAPI",
+        "GitHub",
+        "Google Colab"
+      ]
+    },
+    {
+      "name": "AI foundations",
+      "status": "Academic knowledge",
+      "items": [
+        "LLMs",
+        "GPT",
+        "Attention",
+        "Regression",
+        "Model evaluation"
+      ]
+    },
+    {
+      "name": "Cloud",
+      "status": "Foundational knowledge",
+      "items": [
+        "AWS Cloud Foundations"
+      ]
+    }
+  ],
+  "learning": [
+    {
+      "title": "Continuous AI development",
+      "status": "Learning goals",
+      "description": "Deepen practical Python, SQL and AWS AI skills. New learning updates will be added here."
+    }
+  ],
+  "background": [
+    {
+      "title": "M.S. Computer Science",
+      "description": "University of Colorado Denver · 2026"
+    },
+    {
+      "title": "AI Training Specialist",
+      "description": "FIOLABS Pvt. Ltd. · March 2024 – March 2025"
+    },
+    {
+      "title": "B.Tech. Information Technology",
+      "description": "VBIT, JNTU Hyderabad · 2023"
+    }
+  ]
+}
